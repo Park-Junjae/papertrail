@@ -2929,6 +2929,50 @@
         "drive-20261211-2d32d4f7",
         "drive-20261211-a8319e73"
       ]
+    },
+    {
+      "eventId": "event-c0243abd8a1be774",
+      "paperId": "paper-fd930b7680059451",
+      "paperTitle": "Computational design of a high-precision mitochondrial DNA cytosine base editor",
+      "paperDoi": "10.1038/s41594-025-01714-2",
+      "presentedAt": null,
+      "dateBasis": "user_supplied",
+      "sourceRecord": "manual-20261215",
+      "recordBasis": "user_reported_presentation",
+      "recordedAt": "2026-12-15"
+    },
+    {
+      "eventId": "event-6b925ad22f06cebf",
+      "paperId": "paper-ddfd214df2df787c",
+      "paperTitle": "Prime editing-mediated microhomology enables efficient replacement of large DNA",
+      "paperDoi": "10.1093/nar/gkag626",
+      "presentedAt": null,
+      "dateBasis": "user_supplied",
+      "sourceRecord": "manual-20261215",
+      "recordBasis": "user_reported_presentation",
+      "recordedAt": "2026-12-15"
+    },
+    {
+      "eventId": "event-8f54f32118f9d29f",
+      "paperId": "paper-c4a16f2b8eb723d8",
+      "paperTitle": "Sensitive and unbiased genome-wide profiling of base-editor-induced off-target activity using CHANGE-seq-BE",
+      "paperDoi": "10.1038/s41587-025-02948-7",
+      "presentedAt": null,
+      "dateBasis": "user_supplied",
+      "sourceRecord": "manual-20261215",
+      "recordBasis": "user_reported_presentation",
+      "recordedAt": "2026-12-15"
+    },
+    {
+      "eventId": "event-1444a0b5db22baae",
+      "paperId": "paper-063f5be46ce90f0e",
+      "paperTitle": "Protein-nucleic acid language model-assisted design of precise and compact adenine base editor",
+      "paperDoi": "10.1038/s41467-025-65311-z",
+      "presentedAt": null,
+      "dateBasis": "user_supplied",
+      "sourceRecord": "manual-20261215",
+      "recordBasis": "user_reported_presentation",
+      "recordedAt": "2026-12-15"
     }
   ],
   "historyStatus": "partial",

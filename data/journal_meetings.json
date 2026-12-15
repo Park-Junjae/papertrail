@@ -2513,7 +2513,6 @@
       "recordBasis": "drive_folder_sync",
       "recordedAt": "2026-12-15",
       "evidenceRefs": [
-        "drive-20261106-08ec3185",
         "drive-20261106-24925860"
       ]
     },
@@ -2587,6 +2586,7 @@
       "recordBasis": "drive_folder_sync",
       "recordedAt": "2026-12-15",
       "evidenceRefs": [
+        "drive-20261113-c5d114a2",
         "drive-20261113-ca91a442"
       ]
     },
@@ -2601,7 +2601,6 @@
       "recordBasis": "drive_folder_sync",
       "recordedAt": "2026-12-15",
       "evidenceRefs": [
-        "drive-20261113-c5d114a2",
         "drive-20261113-e56b5e0e"
       ]
     },
@@ -2794,7 +2793,8 @@
       "recordBasis": "drive_folder_sync",
       "recordedAt": "2026-12-15",
       "evidenceRefs": [
-        "drive-20261204-41a6530c"
+        "drive-20261204-41a6530c",
+        "drive-20261204-b6812adf"
       ]
     },
     {
@@ -2808,6 +2808,7 @@
       "recordBasis": "drive_folder_sync",
       "recordedAt": "2026-12-15",
       "evidenceRefs": [
+        "drive-20261204-74d4e8a3",
         "drive-20261204-ecb0857a"
       ]
     },

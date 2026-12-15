@@ -2429,11 +2429,510 @@
       "sourceRecord": "manual-20261026",
       "recordBasis": "user_reported_presentation",
       "recordedAt": "2026-10-26"
+    },
+    {
+      "eventId": "event-545b45497fe90205",
+      "paperId": "paper-8cb2d36aabdc6d34",
+      "paperTitle": "A noncontiguous code for RNA-guided DNA recognition at the origin of CRISPR-Cas",
+      "paperDoi": "10.1126/science.aei0498",
+      "presentedAt": "2026-10-30",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261030-395cce59",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261030-395cce59"
+      ]
+    },
+    {
+      "eventId": "event-fa9c8c0085d0bd63",
+      "paperId": "paper-4ee45815edb838cc",
+      "paperTitle": "DNASE1L3 maintains homeostatic levels of mitochondrial DNA on the mammalian cell surface",
+      "paperDoi": "10.1016/j.molcel.2026.09.012",
+      "presentedAt": "2026-10-30",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261030-b9072eec",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261030-b9072eec"
+      ]
+    },
+    {
+      "eventId": "event-7dca174cd23d1853",
+      "paperId": "paper-72a4a103c79a9883",
+      "paperTitle": "Engineered human Argonaute 2 for targeted C-to-U RNA base editing",
+      "paperDoi": "10.1038/s41587-026-03359-y",
+      "presentedAt": "2026-10-30",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261030-dbbb402f",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261030-49138b1e",
+        "drive-20261030-dbbb402f"
+      ]
+    },
+    {
+      "eventId": "event-508f718735781c0f",
+      "paperId": "paper-af3f1028213811f1",
+      "paperTitle": "Random mtDNA mutagenesis maps genotype-phenotype associations across metabolic contexts and lineages",
+      "paperDoi": "10.64898/2026.10.08.757705",
+      "presentedAt": "2026-10-30",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261030-c85a6835",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261030-c85a6835"
+      ]
+    },
+    {
+      "eventId": "event-2f80b06813e8bc0e",
+      "paperId": "paper-0ac3d0e3585a7d65",
+      "paperTitle": "VIPR RNA-guided DNA recognition by noncontiguous geometric triplex formation",
+      "paperDoi": "10.1126/science.aei3472",
+      "presentedAt": "2026-10-30",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261030-e30dd257",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261030-873db666",
+        "drive-20261030-e30dd257"
+      ]
+    },
+    {
+      "eventId": "event-b9099e29f5118148",
+      "paperId": "paper-42f18b5b026759a4",
+      "paperTitle": "Clinical application of base editing for treating β-thalassaemia",
+      "paperDoi": "10.1038/s41586-026-10342-9",
+      "presentedAt": "2026-11-06",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261106-24925860",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261106-08ec3185",
+        "drive-20261106-24925860"
+      ]
+    },
+    {
+      "eventId": "event-27b4a76efa3341a2",
+      "paperId": "paper-341dad7982474774",
+      "paperTitle": "De novo design of potent CRISPR–Cas13 inhibitors",
+      "paperDoi": "10.1038/s41589-025-02136-3",
+      "presentedAt": "2026-11-06",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261106-d8ecc953",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261106-4344fbbc",
+        "drive-20261106-d8ecc953"
+      ]
+    },
+    {
+      "eventId": "event-f306d2e25666a416",
+      "paperId": "paper-e30b47b2cc48c839",
+      "paperTitle": "Epi-Allele elicits compensatory expression of the non-targeted allele and prevents haploinsufficiency in dominant genetic diseases",
+      "paperDoi": "10.1016/j.stem.2026.08.004",
+      "presentedAt": "2026-11-06",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261106-22849620",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261106-22849620",
+        "drive-20261106-8e775746"
+      ]
+    },
+    {
+      "eventId": "event-ecb0d9e1087253cf",
+      "paperId": "paper-e9d3daf26e995e3a",
+      "paperTitle": "MTERF1 loss buffers against pathogenic mtDNA deletions through transcriptional regulation",
+      "paperDoi": "10.64898/2026.07.16.738964",
+      "presentedAt": "2026-11-06",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261106-fe760b73",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261106-4295bd1b",
+        "drive-20261106-fe760b73"
+      ]
+    },
+    {
+      "eventId": "event-02fdedb606d2b1ae",
+      "paperId": "paper-7d5eee1373189213",
+      "paperTitle": "The chromatin context differently impacts prime editors and base editors and controls the fidelity and purity of base editing",
+      "paperDoi": "10.1016/j.molcel.2026.10.012",
+      "presentedAt": "2026-11-06",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261106-5370eaf6",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261106-5370eaf6"
+      ]
+    },
+    {
+      "eventId": "event-aa2b551f06f39078",
+      "paperId": "paper-40de914301eb62ee",
+      "paperTitle": "A potent epigenetic editor targeting human PCSK9 for durable reduction of low-density lipoprotein cholesterol levels",
+      "paperDoi": "10.1038/s41591-025-03508-x",
+      "presentedAt": "2026-11-13",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261113-ca91a442",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261113-ca91a442"
+      ]
+    },
+    {
+      "eventId": "event-08221f30510ad319",
+      "paperId": "paper-b95722c91ba86af8",
+      "paperTitle": "In Vivo CRISPR Base Editing of ANGPTL3 for Durable Lipid Lowering",
+      "paperDoi": "10.1038/s41586-026-11233-9",
+      "presentedAt": "2026-11-13",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261113-e56b5e0e",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261113-c5d114a2",
+        "drive-20261113-e56b5e0e"
+      ]
+    },
+    {
+      "eventId": "event-999e8809fb794e6a",
+      "paperId": "paper-9450da024ec9b54c",
+      "paperTitle": "Mitochondrial clonal mosaicism encodes a biphasic molecular clock of aging",
+      "paperDoi": "10.1038/s43587-025-00890-6",
+      "presentedAt": "2026-11-13",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261113-f2001e3e",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261113-f2001e3e"
+      ]
+    },
+    {
+      "eventId": "event-10794eaf3b32aca1",
+      "paperId": "paper-365b00a8823f9898",
+      "paperTitle": "Multiplex programming of mappable, molecularly tagged genomic deletions",
+      "paperDoi": "10.64898/2026.10.13.758960",
+      "presentedAt": "2026-11-13",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261113-1c391a4f",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261113-1c391a4f"
+      ]
+    },
+    {
+      "eventId": "event-f78368e2ed09f6fb",
+      "paperId": "paper-bf9b7283a6b928f0",
+      "paperTitle": "Prime editor with rational design and AI-driven optimization for reverse editing window and enhanced fidelity",
+      "paperDoi": "10.1038/s41467-025-60495-w",
+      "presentedAt": "2026-11-13",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261113-2ee86f68",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261113-2ee86f68",
+        "drive-20261113-ea5c8c55"
+      ]
+    },
+    {
+      "eventId": "event-5325ce5af7ca3602",
+      "paperId": "paper-48ce4e7e239e31e5",
+      "paperTitle": "A cryptic binding pocket regulates the metal-dependent activity of Cas9",
+      "paperDoi": "10.1038/s41467-026-78458-0",
+      "presentedAt": "2026-11-20",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261120-09a6ccfb",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261120-0527ebf7",
+        "drive-20261120-09a6ccfb"
+      ]
+    },
+    {
+      "eventId": "event-f7adb4affabc3bf2",
+      "paperId": "paper-b861d2aff4e09831",
+      "paperTitle": "Joint single-cell capture of Cas9 edits and transcriptomes reveals on- and off-target effects on gene expression",
+      "paperDoi": "10.1038/s41592-026-03319-z",
+      "presentedAt": "2026-11-20",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261120-62bb24a2",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261120-62bb24a2",
+        "drive-20261120-ae64291e"
+      ]
+    },
+    {
+      "eventId": "event-fae25d55496cff02",
+      "paperId": "paper-608e492ce0193de3",
+      "paperTitle": "Recordanelles for transcriptome-wide single-cell RNA recording in human cells",
+      "paperDoi": "10.1038/s41587-026-03327-6",
+      "presentedAt": "2026-11-20",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261120-63253fda",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261120-63253fda",
+        "drive-20261120-68c13b73"
+      ]
+    },
+    {
+      "eventId": "event-0b773cb722d115c9",
+      "paperId": "paper-e4ec6c4bb08635ab",
+      "paperTitle": "Scalable probe-based single-cell transcriptional profiling for virtual cell perturbation mapping and synthetic biology phenotyping",
+      "paperDoi": "10.64898/2026.02.04.703058",
+      "presentedAt": "2026-11-20",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261120-5a435904",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261120-54eb7f16",
+        "drive-20261120-5a435904"
+      ]
+    },
+    {
+      "eventId": "event-9bbd82f8086381c6",
+      "paperId": "paper-decd0b64e8978d41",
+      "paperTitle": "Stimulated protein degradation to promote mitochondrial function and neuronal survival",
+      "paperDoi": "10.1126/science.aed2525",
+      "presentedAt": "2026-11-20",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261120-98859c07",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261120-95527f17",
+        "drive-20261120-98859c07"
+      ]
+    },
+    {
+      "eventId": "event-b501952ff72f345f",
+      "paperId": "paper-7145e6ee43a076e8",
+      "paperTitle": "Boosting prime editing with engineered non-canonical pegRNAs",
+      "paperDoi": "10.1038/s41551-026-01650-6",
+      "presentedAt": "2026-11-27",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261127-0eb17162",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261127-0eb17162",
+        "drive-20261127-79279e33"
+      ]
+    },
+    {
+      "eventId": "event-e01bab4bdd19ef30",
+      "paperId": "paper-4654218335b00eb3",
+      "paperTitle": "Efficient editing of mitochondrial DNA using LbCas12a",
+      "paperDoi": "10.1016/j.molcel.2026.11.009",
+      "presentedAt": "2026-11-27",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261127-149e53cb",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261127-149e53cb",
+        "drive-20261127-7e530d9c"
+      ]
+    },
+    {
+      "eventId": "event-5fb9d576d70841f0",
+      "paperId": "paper-0aa9eff544d185e0",
+      "paperTitle": "Joint protein-DNA language modeling enables prediction and engineering of DNA recognition specificity",
+      "paperDoi": "10.64898/2026.11.05.763984",
+      "presentedAt": "2026-11-27",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261127-84f89cd7",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261127-15f6db8f",
+        "drive-20261127-84f89cd7"
+      ]
+    },
+    {
+      "eventId": "event-0c4c460796cbb362",
+      "paperId": "paper-d852aeb419507bdd",
+      "paperTitle": "Respiration-deficient cells require pyruvate carboxylase to suppress asparagine auxotrophy",
+      "paperDoi": "10.1038/s42255-026-01651-4",
+      "presentedAt": "2026-11-27",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261127-e29d2b09",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261127-df98af30",
+        "drive-20261127-e29d2b09"
+      ]
+    },
+    {
+      "eventId": "event-a549e5bead3708da",
+      "paperId": "paper-5306130ac966cc96",
+      "paperTitle": "A prime-editing-based strategy for pooled protein tagging and subcellular localization mapping",
+      "paperDoi": "10.1038/s41556-026-02110-8",
+      "presentedAt": "2026-12-04",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261204-41a6530c",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261204-41a6530c"
+      ]
+    },
+    {
+      "eventId": "event-cee046ea96f0774e",
+      "paperId": "paper-87c6b2f080a3fb0a",
+      "paperTitle": "In vivo genome-editing therapy for Duchenne muscular dystrophy: Preclinical studies and first-in-human trial",
+      "paperDoi": "10.1016/j.cell.2026.09.059",
+      "presentedAt": "2026-12-04",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261204-ecb0857a",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261204-ecb0857a"
+      ]
+    },
+    {
+      "eventId": "event-5ee889a60feb66f9",
+      "paperId": "paper-e52ee5f77d2436bc",
+      "paperTitle": "Photothermal programming of CRISPR-Cas12a enables NIR-II imaging-guided LRRC15 editing for cancer and arthritis therapy",
+      "paperDoi": "10.1016/j.xcrm.2026.103183",
+      "presentedAt": "2026-12-04",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261204-4a31dec5",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261204-4a31dec5"
+      ]
+    },
+    {
+      "eventId": "event-009e9c95c4f52407",
+      "paperId": "paper-4d43ceae6c90d673",
+      "paperTitle": "Programmable design of synthetic plant immune receptors for pathogen protein recognition",
+      "paperDoi": "10.1126/science.aee1792",
+      "presentedAt": "2026-12-04",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261204-50345569",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261204-50345569",
+        "drive-20261204-823c0b7c"
+      ]
+    },
+    {
+      "eventId": "event-a75f297aa691413f",
+      "paperId": "paper-fd075c07984287cb",
+      "paperTitle": "Rapid and scalable personalized ASO screening in patient-derived organoids",
+      "paperDoi": "10.1038/s41586-024-08462-1",
+      "presentedAt": "2026-12-04",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261204-7877a020",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261204-7877a020",
+        "drive-20261204-fb7ed059"
+      ]
+    },
+    {
+      "eventId": "event-451482abefbfbf9a",
+      "paperId": "paper-35f3cf27a25e0b4b",
+      "paperTitle": "A single-amino-acid cleavage controls global mitochondrial complex integrity",
+      "paperDoi": "10.1038/s41594-026-01876-7",
+      "presentedAt": "2026-12-11",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261211-b1a6e982",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261211-25594796",
+        "drive-20261211-b1a6e982"
+      ]
+    },
+    {
+      "eventId": "event-0f8d4b2f79e1ca21",
+      "paperId": "paper-b4a73cb84df053f7",
+      "paperTitle": "CRYSPER and CUREIPES: two new molecular tools enabling analysis of RNA splicing and C-to-U RNA editing-inducible protein expression at single cell resolution",
+      "paperDoi": "10.1093/nar/gkag899",
+      "presentedAt": "2026-12-11",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261211-e39976af",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261211-e39976af"
+      ]
+    },
+    {
+      "eventId": "event-7c6d2785d7bc120d",
+      "paperId": "paper-5b0e7fcfdc067801",
+      "paperTitle": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo",
+      "paperDoi": "10.1038/s41586-026-11360-3",
+      "presentedAt": "2026-12-11",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261211-785fc748",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261211-785fc748",
+        "drive-20261211-fe04d78e"
+      ]
+    },
+    {
+      "eventId": "event-16c7bd9be425d542",
+      "paperId": "paper-2cddbb7d1baf58c0",
+      "paperTitle": "Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST",
+      "paperDoi": "10.1038/s41586-026-11287-9",
+      "presentedAt": "2026-12-11",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261211-af5ce7cb",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261211-9d8459c0",
+        "drive-20261211-af5ce7cb"
+      ]
+    },
+    {
+      "eventId": "event-58c983eb6f3117ab",
+      "paperId": "paper-26b8ddb7a4905ab2",
+      "paperTitle": "Manipulation of protein translation and stem cell self-renewal by CRISPR activation of rRNA transcription",
+      "paperDoi": "10.1126/science.aeh1348",
+      "presentedAt": "2026-12-11",
+      "dateBasis": "folder_label",
+      "sourceRecord": "drive-20261211-2d32d4f7",
+      "recordBasis": "drive_folder_sync",
+      "recordedAt": "2026-12-15",
+      "evidenceRefs": [
+        "drive-20261211-2d32d4f7",
+        "drive-20261211-a8319e73"
+      ]
     }
   ],
   "historyStatus": "partial",
   "schemaVersion": 1,
-  "updatedAt": "2026-10-26",
+  "updatedAt": "2026-12-15",
   "dateQualificationKo": "날짜는 제공 자료의 폴더 표기입니다. 실제 발표 완료일을 확인한 기록은 아닙니다. 날짜 미상 기록도 보존했습니다.",
   "absenceQualificationKo": "발표 기록 없음은 제공된 목록에서 일치 기록을 찾지 못했다는 뜻이며, 미발표를 보장하지 않습니다.",
   "coverageGaps": [
